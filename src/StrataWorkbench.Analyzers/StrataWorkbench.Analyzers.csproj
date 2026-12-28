@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>StrataWorkbench</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Reflection.Metadata" Version="8.0.1" />
+    <ProjectReference Include="..\StrataWorkbench.Core\StrataWorkbench.Core.csproj" />
+  </ItemGroup>
+</Project>

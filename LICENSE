@@ -1,0 +1,48 @@
+Strata Reverse AI Studio — 非商业免费许可协议 (Non-Commercial Free License)
+
+Copyright (c) 2026 airongrong (由起子 熊野 / 张国庆)
+
+================================================================================
+简体中文授权条款（以中文条款为准）
+================================================================================
+
+1. 个人和机构非商业使用免费：
+   本软件及其源代码、文档和附带脚本允许个人、学术研究机构、教育机构及其他组织
+   在**非商业用途**下免费使用、学习、研究、复制和修改。
+
+2. 商业用途须事先取得作者的书面授权：
+   任何个人、公司或机构将本软件（或其修改版本、衍生作品、打包发行物）用于任何
+   **商业用途**——包括但不限于商业销售、付费 SaaS/云服务、商业外包/咨询交付、
+   企业内部商业生产环境部署或作为商业产品组件集成——均必须事先取得版权持有人
+   （作者）的明确书面授权。
+
+3. 使用范围与合规声明：
+   本软件仅限用于自有软件或已获合法授权软件的只读静态分析、源码维护、代码理解
+   与兼容性研究。使用者须自行确保其分析对象与使用行为符合适用法律法规。
+
+4. 保留版权声明与免责声明：
+   在非商业分发或修改本软件时，必须保留本许可协议全文与原作者版权声明。
+   本软件按“现状”（AS IS）提供，不附带任何明示或暗示的担保。
+
+商业授权联系：请通过 GitHub 仓库 airongrong/strata-reverse-ai-studio 联系作者。
+
+================================================================================
+English Summary (For Reference; Simplified Chinese Terms Prevail)
+================================================================================
+
+1. Free for Personal and Institutional Non-Commercial Use:
+   Individuals and institutions (including academic, research, and educational
+   organizations) may freely use, study, copy, and modify this software and its
+   source code for strictly non-commercial purposes.
+
+2. Commercial Use Requires Prior Written Authorization:
+   Any commercial use — including commercial distribution, paid services,
+   commercial consulting/outsourcing delivery, commercial internal production
+   deployment, or bundling into a commercial product — requires prior explicit
+   written authorization from the copyright holder (the author).
+
+3. Authorized Static Analysis Scope & Disclaimer:
+   This software is strictly intended for read-only static analysis, source code
+   maintenance, code comprehension, and compatibility research on software you
+   own or are explicitly authorized to analyze. Provided "AS IS" without
+   warranty of any kind.

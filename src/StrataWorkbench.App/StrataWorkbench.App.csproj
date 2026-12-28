@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RootNamespace>StrataWorkbench.App</RootNamespace>
+    <AssemblyName>StrataReverseAIStudio</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\StrataWorkbench.Core\StrataWorkbench.Core.csproj" />
+    <ProjectReference Include="..\StrataWorkbench.Strata\StrataWorkbench.Strata.csproj" />
+    <ProjectReference Include="..\StrataWorkbench.Analyzers\StrataWorkbench.Analyzers.csproj" />
+  </ItemGroup>
+</Project>
