@@ -1,0 +1,29 @@
+<UserControl x:Class="StrataWorkbench.App.UI.ReviewView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{DynamicResource PanelBackgroundBrush}">
+    <Grid Margin="6">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="双模型独立复核与分歧裁决（严禁自动将模型意见写为已确认事实）"
+                   Foreground="{DynamicResource TextSecondaryBrush}" Margin="0,0,0,6"/>
+        <ListView x:Name="DivergenceList" Grid.Row="1" Background="{DynamicResource CardBackgroundBrush}" Foreground="{DynamicResource TextPrimaryBrush}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="字段" Width="90" DisplayMemberBinding="{Binding Field}"/>
+                    <GridViewColumn Header="初析结论" Width="180" DisplayMemberBinding="{Binding PrimaryValue}"/>
+                    <GridViewColumn Header="复核结论" Width="180" DisplayMemberBinding="{Binding ReviewerValue}"/>
+                    <GridViewColumn Header="级别" Width="60" DisplayMemberBinding="{Binding Severity}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,8,0,0">
+            <Button Content="人工确认 (Confirmed)" Click="OnConfirmClick" Padding="10,4" Margin="0,0,8,0"/>
+            <Button Content="驳回结论 (Rejected)" Click="OnRejectClick" Padding="10,4" Margin="0,0,8,0"/>
+            <Button Content="撤回为草稿 (Draft)" Click="OnRevertClick" Padding="10,4"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

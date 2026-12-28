@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>StrataWorkbench.Cli</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\StrataWorkbench.Core\StrataWorkbench.Core.csproj" />
+    <ProjectReference Include="..\StrataWorkbench.Strata\StrataWorkbench.Strata.csproj" />
+    <ProjectReference Include="..\StrataWorkbench.Analyzers\StrataWorkbench.Analyzers.csproj" />
+  </ItemGroup>
+</Project>
